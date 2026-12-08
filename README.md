@@ -14,11 +14,11 @@ x install WhisperLiveKit
 
 ## Code insight
 
-Total: **54,151** lines of code across **201** files in the top 5 languages.
+Total: **57,824** lines of code across **211** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 36,266 | 1,703 | 6,500 | 160 |
+| Python | 39,917 | 1,824 | 7,187 | 170 |
 | Json | 15,590 | 0 | 4 | 25 |
 | JavaScript | 991 | 40 | 56 | 6 |
 | Css | 551 | 6 | 87 | 1 |
@@ -32,26 +32,26 @@ Total: **54,151** lines of code across **201** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.28` (2026-11-22)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 11,339 · **Forks**: 1,170 · **Open issues**: 263 · **Contributors**: 47
+- **Stars**: 11,343 · **Forks**: 1,171 · **Open issues**: 264 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 137 · **Open PRs**: 2 · **Closed issues**: 263 · **Open issues**: 0 · **Commits**: 1077
+- **Releases**: 35 · **Merged PRs**: 146 · **Open PRs**: 1 · **Closed issues**: 263 · **Open issues**: 1 · **Commits**: 1117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 22 | 1 | 2 | 0 | 54 |
-| last60d | 2026-10-08 | 2 | 32 | 1 | 3 | 0 | 69 |
-| 90d | 2026-09-08 | 2 | 36 | 2 | 5 | 0 | 71 |
-| last180d | 2026-06-10 | 6 | 81 | 2 | 17 | 0 | 187 |
-| 360d | 2025-12-12 | 11 | 87 | 2 | 64 | 0 | 300 |
-| last720d | 2024-12-17 | 35 | 137 | 2 | 263 | 0 | 565 |
+| 30d | 2026-11-08 | 1 | 31 | 1 | 2 | 1 | 71 |
+| last60d | 2026-10-09 | 2 | 41 | 1 | 3 | 1 | 86 |
+| 90d | 2026-09-09 | 2 | 45 | 1 | 5 | 1 | 89 |
+| last180d | 2026-06-11 | 6 | 90 | 1 | 17 | 1 | 208 |
+| 360d | 2025-12-13 | 11 | 96 | 1 | 64 | 1 | 321 |
+| last720d | 2024-12-18 | 35 | 146 | 1 | 263 | 1 | 605 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for WhisperLiveKit lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:34:42Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:30:48Z._
