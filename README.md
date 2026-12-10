@@ -36,7 +36,7 @@ Total: **57,824** lines of code across **211** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,393 · **Forks**: 1,179 · **Open issues**: 264 · **Contributors**: 48
+- **Stars**: 11,434 · **Forks**: 1,178 · **Open issues**: 264 · **Contributors**: 48
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **57,824** lines of code across **211** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 31 | 2 | 2 | 1 | 71 |
-| last60d | 2026-10-10 | 2 | 41 | 2 | 3 | 1 | 86 |
-| 90d | 2026-09-10 | 2 | 43 | 2 | 5 | 1 | 89 |
-| last180d | 2026-06-12 | 6 | 90 | 2 | 17 | 1 | 208 |
-| 360d | 2025-12-14 | 11 | 96 | 2 | 64 | 1 | 321 |
-| last720d | 2024-12-19 | 35 | 146 | 2 | 263 | 1 | 605 |
+| 30d | 2026-11-10 | 1 | 31 | 2 | 2 | 1 | 71 |
+| last60d | 2026-10-11 | 2 | 41 | 2 | 3 | 1 | 86 |
+| 90d | 2026-09-11 | 2 | 43 | 2 | 5 | 1 | 89 |
+| last180d | 2026-06-13 | 6 | 90 | 2 | 17 | 1 | 208 |
+| 360d | 2025-12-15 | 11 | 96 | 2 | 64 | 1 | 321 |
+| last720d | 2024-12-20 | 35 | 146 | 2 | 263 | 1 | 605 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for WhisperLiveKit lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:58:21Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:45:33Z._
