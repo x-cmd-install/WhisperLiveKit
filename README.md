@@ -14,15 +14,15 @@ x install WhisperLiveKit
 
 ## Code insight
 
-Total: **58,474** lines of code across **205** files in the top 5 languages.
+Total: **61,766** lines of code across **216** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 40,542 | 1,849 | 7,297 | 172 |
+| Python | 43,833 | 2,224 | 7,890 | 183 |
 | Json | 15,590 | 0 | 4 | 25 |
 | JavaScript | 991 | 40 | 56 | 6 |
 | Css | 551 | 6 | 87 | 1 |
-| Toml | 315 | 28 | 13 | 1 |
+| Toml | 316 | 30 | 13 | 1 |
 
 ## Source
 
@@ -32,26 +32,26 @@ Total: **58,474** lines of code across **205** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.28` (2026-11-22)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
-- **Stars**: 11,473 · **Forks**: 1,183 · **Open issues**: 265 · **Contributors**: 51
+- **Stars**: 11,477 · **Forks**: 1,184 · **Open issues**: 265 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 159 · **Open PRs**: 7 · **Closed issues**: 263 · **Open issues**: 2 · **Commits**: 1156
+- **Releases**: 35 · **Merged PRs**: 169 · **Open PRs**: 1 · **Closed issues**: 265 · **Open issues**: 0 · **Commits**: 1176
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 42 | 7 | 0 | 2 | 66 |
-| last60d | 2026-10-21 | 2 | 53 | 7 | 3 | 2 | 100 |
-| 90d | 2026-09-21 | 2 | 56 | 7 | 5 | 2 | 105 |
-| last180d | 2026-06-23 | 6 | 103 | 7 | 16 | 2 | 225 |
-| 360d | 2025-12-25 | 11 | 108 | 7 | 61 | 2 | 337 |
-| last720d | 2024-12-30 | 35 | 158 | 7 | 256 | 2 | 644 |
+| 30d | 2026-11-21 | 1 | 52 | 1 | 2 | 0 | 65 |
+| last60d | 2026-10-22 | 2 | 63 | 1 | 5 | 0 | 114 |
+| 90d | 2026-09-22 | 2 | 66 | 1 | 7 | 0 | 119 |
+| last180d | 2026-06-24 | 6 | 113 | 1 | 18 | 0 | 240 |
+| 360d | 2025-12-26 | 11 | 118 | 1 | 63 | 0 | 352 |
+| last720d | 2024-12-31 | 35 | 168 | 1 | 258 | 0 | 664 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for WhisperLiveKit lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:48:14Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:42:38Z._
