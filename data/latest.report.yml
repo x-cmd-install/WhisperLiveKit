@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.2.30"
   latestRelease: "v0.2.30"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T08:04:55Z
+  collectedAt: 2027-01-02T07:28:51Z
 timeline:
   created: 2024-12-19
   lastCommit: 2026-12-31
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-28
   lastPrerelease: 
 popularity:
-  star: 11511
+  star: 11516
   watcher: 58
-  fork: 1201
+  fork: 1202
   release: 37
   contributor: 69
-  pullRequest: 288
-  issue: 279
+  pullRequest: 290
+  issue: 280
 language:
   Python: 2284345
   Swift: 60142
@@ -32,63 +32,63 @@ language:
 totalBytes: 2399694
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 90
-    openPR: 8
+    openPR: 10
     closedIssue: 14
-    openIssue: 2
+    openIssue: 3
     commit: 104
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 4
     mergedPR: 102
-    openPR: 8
+    openPR: 10
     closedIssue: 16
-    openIssue: 2
+    openIssue: 3
     commit: 167
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 4
     mergedPR: 109
-    openPR: 8
+    openPR: 10
     closedIssue: 17
-    openIssue: 2
+    openIssue: 3
     commit: 174
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 8
     mergedPR: 158
-    openPR: 8
+    openPR: 10
     closedIssue: 29
-    openIssue: 2
+    openIssue: 3
     commit: 295
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 13
     mergedPR: 163
-    openPR: 8
+    openPR: 10
     closedIssue: 72
-    openIssue: 2
+    openIssue: 3
     commit: 406
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 37
     mergedPR: 213
-    openPR: 8
+    openPR: 10
     closedIssue: 266
-    openIssue: 2
+    openIssue: 3
     commit: 782
 total:
   release: 37
   mergedPR: 214
-  openPR: 8
+  openPR: 10
   closedIssue: 277
-  openIssue: 2
+  openIssue: 3
   commit: 1294
 ---
 path: /home/runner/.x-repo/github.com/QuentinFuxa/WhisperLiveKit
-collectedAt: 2027-01-01T08:05:01Z
+collectedAt: 2027-01-02T07:28:58Z
 loc:
   Python:
     code: 46377
